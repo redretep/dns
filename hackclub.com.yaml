@@ -6151,3 +6151,6 @@ zoo:
 zwp:
 - type: A
   value: 172.99.233.117
+kuy: # email@example.com U012AB345CD
+  - type: A
+    value: kuy.hackclub.com.
